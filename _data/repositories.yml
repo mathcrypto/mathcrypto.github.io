@@ -1,0 +1,14 @@
+github_users:
+  - mathcrypto
+
+repo_description_lines_max: 2
+
+github_repos:
+  - mathcrypto/forged-fingerprints
+  - mathcrypto/accescheck
+  - mathcrypto/f1-garage
+  - mathcrypto/ai-agent-orchestrator
+  - mathcrypto/rag-system
+  - mathcrypto/zkFuzzer
+  - mathcrypto/ethereum_proof_zkvm
+  - mathcrypto/SSLES
