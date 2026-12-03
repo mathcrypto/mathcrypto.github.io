@@ -1,0 +1,92 @@
+<!--title:Research-->
+<!--desc:Research by Amira Bouguera on AI verification, AI security, and cryptographic protocols.-->
+<section class="page-head">
+  <h1>Research</h1>
+  <p class="lede">My work is about one question: how do you check that a system did what it claims? Today the system is an AI model. Before, it was a blockchain protocol. The tools are the same: zero-knowledge proofs, signatures, attestation, and careful audits of the code that implements them.</p>
+</section>
+
+<section class="block">
+  <h2>AI verification and security</h2>
+
+  <article class="entry" id="zkml">
+    <div class="entry-meta"><span class="tag">2026 · ongoing</span></div>
+    <h3>Soundness of zkML provers</h3>
+    <p>A zero-knowledge proof of inference says "this model produced this output". The claim is only as strong as the prover and verifier code behind it: if a circuit is under-constrained, or a verifier accepts something it should not, a proof can pass for a computation that never happened.</p>
+    <p>I am auditing FlashProve, a zero-knowledge prover for LLM inference, for this class of bugs. I built the verifier and confirmed that valid proofs are accepted and altered proof files rejected. The next step is systematic soundness testing across verifier implementations, and checking what the proof actually binds to: the exact model, the inputs, the arithmetic.</p>
+  </article>
+
+  <article class="entry" id="attestation">
+    <div class="entry-meta"><span class="tag">2026 · ongoing</span></div>
+    <h3>Hardware attestation for AI workloads</h3>
+    <p>Proofs are one way to verify inference; trusted hardware is the other. I study remote attestation in confidential computing (Intel SGX and TDX, AMD SEV-SNP, NVIDIA H100) and what it can and cannot guarantee about which model ran, on which hardware, with which inputs.</p>
+  </article>
+
+  <article class="entry" id="fingerprints">
+    <div class="entry-meta"><span class="tag">2026 · Lexsi AI Safety &amp; Alignment Hackathon</span></div>
+    <h3>Forged Fingerprints</h3>
+    <p>Open-weight models are fine-tuned and re-uploaded constantly, and fine-tuning can quietly remove safety training. A proposed cheap check compares a fine-tune's refusal fingerprint, the activation direction that separates harmful from harmless prompts, with the original's. That check had only been tested against ordinary fine-tunes.</p>
+    <p>With a teammate, I measured a stable reference fingerprint on Cohere's Tiny Aya (cosine 0.995 across prompt splits, in English, French and Hindi), designed fine-tunes that target safety while preserving the fingerprint, and built a multi-signal check combining the fingerprint with circuit overlap, secret probes and SHA-256 commitments.</p>
+    <p class="links"><a href="https://github.com/mathcrypto/forged-fingerprints">Code</a></p>
+  </article>
+
+  <article class="entry" id="coalition">
+    <div class="entry-meta"><span class="tag">2026 · Middle Powers Hackathon · 2nd place</span></div>
+    <h3>Coalition Leverage Desk</h3>
+    <p>One mid-sized country has little leverage over a frontier AI lab; a group of them, pooling market access, has a lot, but only if their commitments are credible. The tool estimates a coalition's leverage over a given lab and lets countries agree on safety demands.</p>
+    <p>Each country's officer signs with a BLS multisignature. Signatures aggregate into one publicly verifiable signature showing exactly which countries back the notice, and they are sealed and opened together, so no country can hold out to be the deciding vote.</p>
+  </article>
+</section>
+
+<section class="block">
+  <h2>Cryptographic protocols</h2>
+
+  <article class="entry">
+    <div class="entry-meta"><span class="tag">2025–26 · AminoChain</span></div>
+    <h3>Donor privacy for a biospecimen marketplace</h3>
+    <p>Keeping donors anonymous while still letting health institutions contact them. Each sample has its own ID; its link to the donor is encrypted client-side, with zero-knowledge proofs of inclusion. Designed for the Myasthenia Gravis Repository Initiative with ImYoo Health.</p>
+  </article>
+
+  <article class="entry">
+    <div class="entry-meta"><span class="tag">2023–25 · Spacemesh</span></div>
+    <h3>Athena VM</h3>
+    <p>Technical design and specification of Athena, Spacemesh's RISC-V execution runtime: transaction submission, relay-based processing, and bundling for L1 integration, informed by a comparison of ZK-rollup and optimistic-rollup architectures.</p>
+    <p class="links"><a href="https://github.com/athenavm">Athena on GitHub</a></p>
+  </article>
+
+  <article class="entry">
+    <div class="entry-meta"><span class="tag">2022–24 · INTU</span></div>
+    <h3>Lisbon Account Protocol</h3>
+    <p>A threshold-signature account protocol: accounts whose signing key is split across devices and factors, producing standard ECDSA signatures that any EVM chain verifies. I designed and specified the protocol, co-authored the whitepaper, and implemented the client SDK and key-share logic.</p>
+  </article>
+
+  <article class="entry">
+    <div class="entry-meta"><span class="tag">2021–22 · IOHK</span></div>
+    <h3>Shielded transactions for Midnight</h3>
+    <p>Implementation of private transactions for Midnight, Cardano's data-protection sidechain, on a PLONK-based proof system.</p>
+  </article>
+
+  <article class="entry">
+    <div class="entry-meta"><span class="tag">2019 · ethresear.ch</span></div>
+    <h3>Single secret leader election with SNARKs</h3>
+    <p>A protocol to elect one block proposer secretly: a SNARK proves Merkle membership of the signer's key, a valid signature on the beacon value, and a hash preimage, at about 16,000 constraints with a MiMC-based Merkle proof.</p>
+    <p class="links"><a href="https://ethresear.ch/t/low-overhead-secret-single-leader-election/5994/9">Post</a> · <a href="https://github.com/mathcrypto/SSLES">Code</a></p>
+  </article>
+
+  <article class="entry">
+    <div class="entry-meta"><span class="tag">2018–20 · ConsenSys</span></div>
+    <h3>HellHound</h3>
+    <p>A decentralized blind-computation platform: nodes compute over encrypted data so that applications can use it without seeing it. I co-founded the project and was its CTO, responsible for the cryptographic design.</p>
+    <p class="links"><a href="https://github.com/Consensys/hellhound">GitHub</a> · <a href="https://medium.com/@hellhound_eth/privacy-by-design-for-all-dapps-now-7f792b88dae3">Article</a></p>
+  </article>
+</section>
+
+<section class="block">
+  <h2>Tools and engineering</h2>
+  <ul class="list">
+    <li><span class="yr">2025</span><div><a href="https://github.com/mathcrypto/zkFuzzer">zkFuzzer</a>: fuzzing and R1CS constraint analysis for Circom circuits</div></li>
+    <li><span class="yr">2026</span><div><a href="https://github.com/mathcrypto/accescheck">AccèsCheck</a>: finds medical practices with documented accessibility, from France's Accès Libre open data</div></li>
+    <li><span class="yr">2026</span><div><a href="https://github.com/mathcrypto/f1-garage">F1 Garage</a>: an agent on NVIDIA Nemotron that explains the new F1 regulations in a 3D garage</div></li>
+    <li><span class="yr">2026</span><div><a href="https://github.com/mathcrypto/ai-agent-orchestrator">Agent orchestrator</a>: multi-agent daily research briefing with LangChain Deep Agents</div></li>
+    <li><span class="yr">2026</span><div><a href="https://github.com/mathcrypto/rag-system">RAG system</a>: hybrid retrieval, reranking and evaluation, end to end</div></li>
+  </ul>
+</section>

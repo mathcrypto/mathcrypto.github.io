@@ -9,13 +9,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Copy site files
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build pages
         run: |
-          mkdir public
-          cp index.html style.css .nojekyll public/
-          if [ -d assets ]; then cp -r assets public/; fi
+          mkdir -p out
+          python build.py
+          cp style.css site.js .nojekyll out/
+          if [ -d assets ]; then cp -r assets out/; fi
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./public
+          publish_dir: ./out
           force_orphan: true
