@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amira Bouguera</title>
+<meta name="description" content="Amira Bouguera, cryptographer and security researcher working on AI verification: proofs of inference, hardware attestation, and their security.">
+<meta property="og:title" content="Amira Bouguera">
+<meta property="og:description" content="Amira Bouguera, cryptographer and security researcher working on AI verification: proofs of inference, hardware attestation, and their security.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="index.html">Amira Bouguera</a>
+    <nav class="nav"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="writing.html">Writing</a><a href="talks.html">Talks</a><a href="experience.html">Experience</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero hero-grid">
+  <div>
+    <p class="eyebrow">Cryptographer · Security researcher · Paris</p>
+    <h1>Checking what AI systems actually compute.</h1>
+    <p class="lede">I'm Amira Bouguera. I work on <strong>AI verification</strong>: zero-knowledge proofs of inference, hardware attestation in confidential computing, and the security of both. Before this, I spent ten years designing and auditing cryptographic protocols at ConsenSys, IOHK, Spacemesh, INTU and AminoChain.</p>
+    <p class="quick">
+      <a href="https://github.com/mathcrypto">GitHub ↗</a>
+      <a href="https://x.com/amirabouguera">X ↗</a>
+      <a href="https://www.linkedin.com/in/amira-bouguera-282025a6">LinkedIn ↗</a>
+      <a href="https://substack.com/@amirabouguera">Substack ↗</a>
+      <a href="mailto:bougueraamira4@gmail.com">Email ↗</a>
+    </p>
+  </div>
+  <figure class="portrait">
+    <!-- To use a photo: add assets/img/amira.jpg and replace the span below with
+         <img src="assets/img/amira.jpg" alt="Amira Bouguera"> -->
+    <span class="monogram" aria-hidden="true">AB</span>
+  </figure>
+</section>
+
+<section class="interests">
+  <span>Verified inference</span>
+  <span>zkML soundness</span>
+  <span>TEE attestation</span>
+  <span>AI red-teaming</span>
+  <span>Zero-knowledge proofs</span>
+  <span>Threshold signatures</span>
+</section>
+
+<section class="block">
+  <div class="block-head">
+    <h2>Current work</h2>
+    <a class="more" href="research.html">All research →</a>
+  </div>
+  <div class="cards">
+    <a class="card" href="research.html#zkml">
+      <div class="art">
+        <svg viewBox="0 0 240 120" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="20" y="22" width="34" height="22" rx="4"/><rect x="20" y="76" width="34" height="22" rx="4"/>
+            <rect x="96" y="49" width="34" height="22" rx="4"/><rect x="172" y="49" width="44" height="22" rx="11"/>
+            <path d="M54 33 C76 33 76 60 96 60"/><path d="M54 87 C76 87 76 60 96 60"/><path d="M130 60 H172"/>
+            <path d="M184 60 l6 6 l12 -12" stroke-width="2"/>
+          </g>
+          <g fill="currentColor" opacity=".35"><circle cx="37" cy="33" r="3"/><circle cx="37" cy="87" r="3"/><circle cx="113" cy="60" r="3"/></g>
+        </svg>
+      </div>
+      <span class="tag">Verified inference · ongoing</span>
+      <h3>Soundness of zkML provers</h3>
+      <p>Auditing FlashProve, a zero-knowledge prover for LLM inference, for bugs that let a proof pass for a computation that never happened.</p>
+    </a>
+    <a class="card" href="research.html#fingerprints">
+      <div class="art">
+        <svg viewBox="0 0 240 120" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M80 92 C60 80 58 44 84 34 C110 24 132 44 128 70"/>
+            <path d="M90 84 C76 74 76 50 92 44 C108 38 120 52 116 70"/>
+            <path d="M100 76 C92 68 94 56 102 54 C110 52 112 62 108 72"/>
+            <path d="M70 100 C40 80 44 30 84 20 C124 12 148 46 138 80"/>
+            <path d="M150 60 H204" stroke-dasharray="4 4"/><path d="M196 52 l8 8 l-8 8"/>
+          </g>
+          <circle cx="214" cy="60" r="6" fill="currentColor" opacity=".35"/>
+        </svg>
+      </div>
+      <span class="tag">AI security · 2026</span>
+      <h3>Forged Fingerprints</h3>
+      <p>Fine-tunes that remove a model's safety training while keeping the refusal fingerprint used to attest it, and a check that is harder to forge.</p>
+    </a>
+    <a class="card" href="research.html#coalition">
+      <div class="art">
+        <svg viewBox="0 0 240 120" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="40" cy="24" r="9"/><circle cx="40" cy="60" r="9"/><circle cx="40" cy="96" r="9"/>
+            <circle cx="88" cy="24" r="9"/><circle cx="88" cy="96" r="9"/>
+            <path d="M49 24 C120 24 130 60 160 60"/><path d="M49 60 H160"/><path d="M49 96 C120 96 130 60 160 60"/>
+            <path d="M97 24 C130 30 140 60 160 60"/><path d="M97 96 C130 90 140 60 160 60"/>
+            <rect x="160" y="44" width="56" height="32" rx="6"/>
+          </g>
+          <text x="188" y="65" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="currentColor">σ agg</text>
+        </svg>
+      </div>
+      <span class="tag">Technical governance · 2nd place</span>
+      <h3>Coalition Leverage Desk</h3>
+      <p>BLS multisignatures that let middle-power countries commit together to safety demands toward frontier AI labs.</p>
+    </a>
+  </div>
+</section>
+
+<section class="block">
+  <div class="block-head">
+    <h2>Featured talk</h2>
+    <a class="more" href="talks.html">All talks →</a>
+  </div>
+  <div class="feature">
+    <div class="video" data-yt="MIIqw6u7MOs" data-title="Faster, Better, Stronger, Safer: BLS + ZKPs, EthCC[6]"></div>
+    <div class="feature-text">
+      <span class="tag">EthCC[6] · Paris · 2023</span>
+      <h3>Faster, Better, Stronger, Safer: BLS + ZKPs = better Web3 for all</h3>
+      <p>Why combining zero-knowledge proofs with threshold BLS signatures gives stronger guarantees when several parties compute a joint result without revealing their inputs.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block two-col">
+  <div>
+    <div class="block-head">
+      <h2>Selected writing</h2>
+      <a class="more" href="writing.html">All →</a>
+    </div>
+    <ul class="list compact">
+      <li><span class="yr">2026</span><div><a href="https://hackmd.io/@QmCYMVNVQuqRJhiqMlXVdA/ry2LIyiMGx">Forensic analysis of the SecondFi wallet exploit</a></div></li>
+      <li><span class="yr">2023</span><div>INTU whitepaper: the Lisbon Account Protocol</div></li>
+      <li><span class="yr">2019</span><div><a href="https://ethresear.ch/t/low-overhead-secret-single-leader-election/5994/9">Single secret leader election with SNARKs</a></div></li>
+      <li><span class="yr">2019</span><div><a href="https://medium.com/@hellhound_eth/privacy-by-design-for-all-dapps-now-7f792b88dae3">Privacy by design for all dApps, now</a></div></li>
+    </ul>
+  </div>
+  <div>
+    <div class="block-head">
+      <h2>Open source</h2>
+      <a class="more" href="https://github.com/mathcrypto">GitHub →</a>
+    </div>
+    <ul class="repos">
+      <li><a href="https://github.com/mathcrypto/zkFuzzer">zkFuzzer</a><span>Fuzzing and constraint analysis for Circom circuits</span></li>
+      <li><a href="https://github.com/mathcrypto/forged-fingerprints">forged-fingerprints</a><span>Attacks on refusal-fingerprint attestation</span></li>
+      <li><a href="https://github.com/mathcrypto/SSLES">SSLES</a><span>Secret leader election with SNARKs</span></li>
+      <li><a href="https://github.com/mathcrypto/accescheck">accescheck</a><span>Accessible medical practices from open data</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <h2>Featured in</h2>
+  <ul class="press">
+    <li><a href="https://cryptoast.fr/bitcoin-ia-plus-dangereuse-quantique-2-developpeurs-expliquent-tout-faut-savoir/">Cryptoast</a><span>Is AI more dangerous than quantum for Bitcoin? · 2026</span></li>
+    <li><a href="https://wearetechwomen.com/inspirational-woman-amira-bouguera-cryptographer-security-engineer-consensys-2/">WeAreTechWomen</a><span>Inspirational Woman profile · 2021</span></li>
+    <li><a href="https://consensys.io/blog/people-behind-the-machine-meet-cryptographer-blockchain-researcher-amira-bouguera">ConsenSys</a><span>People behind the machine · interview</span></li>
+  </ul>
+</section>
+
+<section class="contact">
+  <h2>Get in touch</h2>
+  <p>I'm open to research and engineering roles in AI verification and security, and to collaborations on zkML soundness and hardware attestation.</p>
+  <p class="quick">
+    <a href="mailto:bougueraamira4@gmail.com">bougueraamira4@gmail.com</a>
+    <a href="https://www.linkedin.com/in/amira-bouguera-282025a6">LinkedIn ↗</a>
+    <span class="handle">Discord: wonderwomann</span>
+  </p>
+</section>
+
+</main>
+<footer class="wrap foot">
+  <div class="foot-links"><a href="https://github.com/mathcrypto">GitHub</a> <a href="https://www.linkedin.com/in/amira-bouguera-282025a6">LinkedIn</a> <a href="https://x.com/amirabouguera">X</a> <a href="https://substack.com/@amirabouguera">Substack</a> <a href="https://huggingface.co/AmiraBou">Hugging Face</a> <a href="mailto:bougueraamira4@gmail.com">Email</a> <span class="handle" title="Discord username">Discord: wonderwomann</span></div>
+  <p>© 2026 Amira Bouguera · Paris</p>
+</footer>
+<script src="site.js?v=5"></script>
+</body>
+</html>
