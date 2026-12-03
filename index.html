@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amira Bouguera</title>
+<meta name="description" content="Amira Bouguera, cryptographer and security researcher working on AI verification: proofs of inference, hardware attestation, and their security.">
+<meta property="og:title" content="Amira Bouguera">
+<meta property="og:description" content="Cryptographer and security researcher working on AI verification.">
+<meta property="og:url" content="https://mathcrypto.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<header class="intro">
+  <h1>Amira Bouguera</h1>
+  <p class="role">Cryptographer and security researcher · Paris</p>
+  <nav class="links">
+    <a href="https://github.com/mathcrypto">GitHub</a>
+    <a href="https://www.linkedin.com/in/amira-bouguera-282025a6">LinkedIn</a>
+    <a href="https://x.com/amirabouguera">X</a>
+    <a href="https://substack.com/@amirabouguera">Substack</a>
+    <a href="https://huggingface.co/AmiraBou">Hugging Face</a>
+  </nav>
+</header>
+
+<section class="bio">
+  <p>I work on <strong>AI verification</strong>: methods to check what an AI system actually computed. My current focus is the soundness of zero-knowledge proofs of inference and the hardware side of the problem, attestation in confidential computing (Intel TDX, AMD SEV-SNP, NVIDIA H100).</p>
+  <p>Before this, I spent ten years in cryptography and blockchain security: protocol design, zero-knowledge proof systems, threshold signatures and security audits, at ConsenSys, IOHK, Spacemesh, INTU and AminoChain. I studied cryptography at Ensimag and taught it at Université Paris 8.</p>
+</section>
+
+<section>
+  <h2>Research</h2>
+
+  <article class="item">
+    <div class="item-head">
+      <h3>Soundness of zkML provers</h3>
+      <span class="meta">2026 · ongoing</span>
+    </div>
+    <p>An audit of FlashProve, a zero-knowledge prover for LLM inference, for soundness bugs: under-constrained circuits, mismatches between verifier implementations, and gaps between what the proof covers and what is claimed about the model.</p>
+  </article>
+
+  <article class="item">
+    <div class="item-head">
+      <h3>Forged Fingerprints</h3>
+      <span class="meta">2026</span>
+    </div>
+    <p>Refusal-vector fingerprints have been proposed as a cheap check that a fine-tuned model kept its safety training. We design fine-tunes that remove safety while keeping the fingerprint, and a multi-signal check that is harder to forge.</p>
+    <p class="sub">Lexsi AI Safety &amp; Alignment Hackathon, red-teaming track · <a href="https://github.com/mathcrypto/forged-fingerprints">code</a></p>
+  </article>
+
+  <article class="item">
+    <div class="item-head">
+      <h3>Coalition Leverage Desk</h3>
+      <span class="meta">2026</span>
+    </div>
+    <p>A coordination tool for middle-power countries negotiating safety conditions with frontier AI labs. Demands are co-signed with BLS multisignatures in a sealed round, so each commitment is publicly verifiable and no country can hold out to be the deciding vote.</p>
+    <p class="sub">Middle Powers Hackathon, 2nd place</p>
+  </article>
+</section>
+
+<section>
+  <h2>Writing</h2>
+  <ul class="rows">
+    <li><span class="yr">2026</span><span><a href="https://hackmd.io/@QmCYMVNVQuqRJhiqMlXVdA/ry2LIyiMGx">Forensic analysis of the SecondFi wallet exploit</a> <em>HackMD</em></span></li>
+    <li><span class="yr">2026</span><span><a href="https://substack.com/@amirabouguera">Autonomous AI agents and the permission paradox</a> <em>Substack</em></span></li>
+    <li><span class="yr">2026</span><span><a href="https://substack.com/@amirabouguera">Building a production RAG pipeline, step by step</a> <em>Substack</em></span></li>
+    <li><span class="yr">2024</span><span>Athena Virtual Machine specification <em>Spacemesh</em></span></li>
+    <li><span class="yr">2023</span><span>INTU whitepaper: the Lisbon Account Protocol, with J. Bourque <em>INTU</em></span></li>
+    <li><span class="yr">2021</span><span>HOPR yellow paper <em>HOPR</em></span></li>
+    <li><span class="yr">2019</span><span>Single secret leader election with SNARKs <em>ethresear.ch</em> · <a href="https://github.com/mathcrypto/SSLES">code</a></span></li>
+    <li><span class="yr">2018</span><span>HellHound whitepaper <em>ConsenSys</em></span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <ul class="rows">
+    <li><span class="yr">2026</span><span><a href="https://github.com/mathcrypto/accescheck">AccèsCheck</a>: finds medical practices with documented wheelchair access, using open data from Accès Libre</span></li>
+    <li><span class="yr">2026</span><span><a href="https://github.com/mathcrypto/f1-garage">F1 Garage</a>: an agent on NVIDIA Nemotron that explains the new F1 regulations in a 3D garage</span></li>
+    <li><span class="yr">2026</span><span><a href="https://github.com/mathcrypto/ai-agent-orchestrator">Agent orchestrator</a>: multi-agent daily research briefing, LangChain Deep Agents</span></li>
+    <li><span class="yr">2026</span><span><a href="https://github.com/mathcrypto/rag-system">RAG system</a>: hybrid retrieval, reranking and evaluation, end to end</span></li>
+    <li><span class="yr">2025</span><span><a href="https://github.com/mathcrypto/zkFuzzer">zkFuzzer</a>: fuzzing and constraint analysis for Circom circuits</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <ul class="rows">
+    <li><span class="yr">2026–</span><span><strong>Independent researcher</strong>, AI verification</span></li>
+    <li><span class="yr">2025–26</span><span><strong>AminoChain</strong>, protocol lead engineer: privacy protocol for donor data in a biospecimen marketplace</span></li>
+    <li><span class="yr">2023–25</span><span><strong>Spacemesh</strong>, protocol researcher: design and specification of the Athena VM</span></li>
+    <li><span class="yr">2022–24</span><span><strong>INTU</strong>, lead cryptographer: threshold-signature account protocol</span></li>
+    <li><span class="yr">2021–22</span><span><strong>IOHK</strong>, cryptographic engineer: shielded transactions for Midnight, PLONK</span></li>
+    <li><span class="yr">2020–21</span><span><strong>Université Paris 8, ESCE</strong>, lecturer in cryptography and blockchain</span></li>
+    <li><span class="yr">2018–20</span><span><strong>ConsenSys</strong>, cryptographer; co-founder and CTO of HellHound</span></li>
+    <li><span class="yr">2017</span><span><strong>Stratumn</strong>, research engineer: blockchain security audits</span></li>
+  </ul>
+  <p class="sub">Education: Ensimag, cryptography and cybersecurity.</p>
+</section>
+
+<section>
+  <h2>Talks</h2>
+  <p class="plain">EthCC 2023 (BLS signatures and ZK proofs) · EthCC 2021 (HOPR) · Blockchain Open4all 2023 · Paris P2P Festival · DappCon 2018 (HellHound)</p>
+</section>
+
+<footer>
+  <p>Contact: <a href="https://www.linkedin.com/in/amira-bouguera-282025a6">LinkedIn</a></p>
+</footer>
+
+</main>
+</body>
+</html>

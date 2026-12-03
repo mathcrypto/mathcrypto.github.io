@@ -1,18 +1,15 @@
 # mathcrypto.github.io
 
-Personal site of Amira Bouguera, built with [al-folio](https://github.com/alshedivat/al-folio) (MIT licence) and hosted on GitHub Pages.
+Personal site of Amira Bouguera: one static page, `index.html` + `style.css`. No build tools.
 
-Every push to `main` rebuilds and redeploys the site through GitHub Actions (`.github/workflows/deploy.yml`).
+Every push to `main` publishes the site (GitHub Actions copies the files to the `gh-pages` branch).
 
 ## How to add things
 
-| To add | Edit | Example |
-|---|---|---|
-| A news line (hackathon, new project, talk) | new file in `_news/` | copy `_news/2026-11-middle-powers.md`, change the date and the sentence |
-| A project | new file in `_projects/` | copy any file there; `category` must be one of the three in `_pages/projects.md`; `importance` sets the order |
-| A paper, post or whitepaper | new entry in `_bibliography/papers.bib` | `html = {link}` adds a link button, `selected = {true}` shows it on the home page |
-| A job, certificate or talk | `_data/cv.yml` | same format as the entries already there |
-| Your photo | save it as `assets/img/prof_pic.jpg`, then uncomment `image:` in `_pages/about.md` | |
-| Your CV PDF | save it as `assets/pdf/cv.pdf`, then uncomment `cv_pdf` in `_data/socials.yml` and `_pages/cv.md` | |
+All content is in `index.html`. Copy an existing line in the right section and edit it:
 
-Edits can be made directly on github.com (pencil icon on a file); the site updates a couple of minutes after you commit.
+- **Research** item: copy one `<article class="item">` block.
+- **Writing**, **Projects**, **Experience**: copy one `<li>` line. The first `<span>` is the year.
+- **Talks**: add to the line, separated by ` · `.
+
+You can edit directly on github.com (pencil icon); the site updates about a minute after you commit.
