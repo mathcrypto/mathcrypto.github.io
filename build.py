@@ -7,11 +7,11 @@ LINKS = [
  ("https://x.com/amirabouguera","X"),
  ("https://substack.com/@amirabouguera","Substack"),
  ("https://huggingface.co/AmiraBou","Hugging Face"),
- # ("https://discord.com/users/YOUR_ID","Discord"),
+ ("mailto:bougueraamira4@gmail.com","Email"),
 ]
 def page(fname, title, desc, body):
     nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h==fname else ""}>{t}</a>' for h,t in NAV)
-    links = " ".join(f'<a href="{u}">{t}</a>' for u,t in LINKS)
+    links = " ".join(f'<a href="{u}">{t}</a>' for u,t in LINKS) + ' <span class="handle" title="Discord username">Discord: wonderwomann</span>'
     full_title = "Amira Bouguera" if fname=="index.html" else f"{title} · Amira Bouguera"
     return f'''<!doctype html>
 <html lang="en">
@@ -25,7 +25,7 @@ def page(fname, title, desc, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500&family=JetBrains+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="top">
@@ -41,7 +41,7 @@ def page(fname, title, desc, body):
   <div class="foot-links">{links}</div>
   <p>© 2026 Amira Bouguera · Paris</p>
 </footer>
-<script src="site.js?v=4"></script>
+<script src="site.js?v=5"></script>
 </body>
 </html>
 '''

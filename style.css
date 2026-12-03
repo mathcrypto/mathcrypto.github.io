@@ -197,3 +197,4 @@ h2 {
   .timeline::before, .timeline .job::before { display: none; }
   .timeline .job > div:last-child { padding-left: 0; }
 }
+.handle { color: var(--muted); font-family: var(--mono); font-size: 0.84rem; }
